@@ -27,9 +27,3 @@ I’m studying distributed systems, AWS architecture (SAA) and how backends beha
 I’m open to collaborating on open-source microservices and full-stack apps that need to scale. If you’ve tuned a busy API or improved a deployment pipeline, I’d love to hear what worked.
 
 Feel free to ask me about **NestJS**, **Spring Boot (Java)**, **REST API design** or **TypeScript**.
-
----
-
-<p align="center">
-  <em>Living Saigon · My city in 144 × 96 pixels. <a href="https://keithv.me/">Tap the river</a> and watch the ferry pick up speed.</em>
-</p>
