@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://keithv.me/">
-    <img src="https://keithv.me/saigon-day.png" width="144" height="96" alt="Living Saigon — a pixel view of the skyline and river">
+    <img src="./assets/living-saigon.gif" width="216" height="144" alt="Living Saigon — a pixel art ferry crossing the Saigon River beneath the city skyline">
   </a>
 </p>
 
